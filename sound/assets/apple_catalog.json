@@ -1,0 +1,1582 @@
+{
+  "count": 83,
+  "items": [
+    {
+      "id": "sounds_basso",
+      "name": "Basso",
+      "category": "sounds",
+      "rel_path": "sounds/Basso.aiff",
+      "system_path": "/System/Library/Sounds/Basso.aiff",
+      "seconds": 0.768,
+      "size_kb": 216.2,
+      "tags": [
+        "sounds",
+        "低沉",
+        "错误",
+        "拒绝",
+        "失败",
+        "low",
+        "error",
+        "deny",
+        "fail"
+      ]
+    },
+    {
+      "id": "sounds_blow",
+      "name": "Blow",
+      "category": "sounds",
+      "rel_path": "sounds/Blow.aiff",
+      "system_path": "/System/Library/Sounds/Blow.aiff",
+      "seconds": 1.402,
+      "size_kb": 394.3,
+      "tags": [
+        "sounds",
+        "轻吹",
+        "柔风",
+        "过渡",
+        "blow",
+        "soft",
+        "air"
+      ]
+    },
+    {
+      "id": "sounds_bottle",
+      "name": "Bottle",
+      "category": "sounds",
+      "rel_path": "sounds/Bottle.aiff",
+      "system_path": "/System/Library/Sounds/Bottle.aiff",
+      "seconds": 0.773,
+      "size_kb": 217.5,
+      "tags": [
+        "sounds",
+        "瓶口",
+        "轻弹",
+        "有趣",
+        "bottle",
+        "pop",
+        "playful"
+      ]
+    },
+    {
+      "id": "sounds_frog",
+      "name": "Frog",
+      "category": "sounds",
+      "rel_path": "sounds/Frog.aiff",
+      "system_path": "/System/Library/Sounds/Frog.aiff",
+      "seconds": 0.719,
+      "size_kb": 202.2,
+      "tags": [
+        "sounds",
+        "俏皮",
+        "反转",
+        "轻敲",
+        "frog",
+        "quirky",
+        "tap"
+      ]
+    },
+    {
+      "id": "sounds_funk",
+      "name": "Funk",
+      "category": "sounds",
+      "rel_path": "sounds/Funk.aiff",
+      "system_path": "/System/Library/Sounds/Funk.aiff",
+      "seconds": 2.163,
+      "size_kb": 608.5,
+      "tags": [
+        "sounds",
+        "报错",
+        "警告",
+        "顿音",
+        "木质",
+        "error",
+        "warning",
+        "thump",
+        "alert"
+      ]
+    },
+    {
+      "id": "sounds_glass",
+      "name": "Glass",
+      "category": "sounds",
+      "rel_path": "sounds/Glass.aiff",
+      "system_path": "/System/Library/Sounds/Glass.aiff",
+      "seconds": 1.65,
+      "size_kb": 464.1,
+      "tags": [
+        "sounds",
+        "光晕",
+        "成功",
+        "水晶",
+        "收尾",
+        "完成",
+        "glass",
+        "success",
+        "glow",
+        "finish"
+      ]
+    },
+    {
+      "id": "sounds_hero",
+      "name": "Hero",
+      "category": "sounds",
+      "rel_path": "sounds/Hero.aiff",
+      "system_path": "/System/Library/Sounds/Hero.aiff",
+      "seconds": 1.057,
+      "size_kb": 297.2,
+      "tags": [
+        "sounds",
+        "登场",
+        "亮点",
+        "高光",
+        "hero",
+        "reveal",
+        "highlight"
+      ]
+    },
+    {
+      "id": "sounds_morse",
+      "name": "Morse",
+      "category": "sounds",
+      "rel_path": "sounds/Morse.aiff",
+      "system_path": "/System/Library/Sounds/Morse.aiff",
+      "seconds": 0.704,
+      "size_kb": 197.9,
+      "tags": [
+        "sounds",
+        "电报",
+        "数据",
+        "代码",
+        "科技",
+        "morse",
+        "code",
+        "tech",
+        "data"
+      ]
+    },
+    {
+      "id": "sounds_ping",
+      "name": "Ping",
+      "category": "sounds",
+      "rel_path": "sounds/Ping.aiff",
+      "system_path": "/System/Library/Sounds/Ping.aiff",
+      "seconds": 1.502,
+      "size_kb": 422.4,
+      "tags": [
+        "sounds",
+        "提醒",
+        "高亮",
+        "定位",
+        "ping",
+        "alert",
+        "notice"
+      ]
+    },
+    {
+      "id": "sounds_pop",
+      "name": "Pop",
+      "category": "sounds",
+      "rel_path": "sounds/Pop.aiff",
+      "system_path": "/System/Library/Sounds/Pop.aiff",
+      "seconds": 1.627,
+      "size_kb": 457.8,
+      "tags": [
+        "sounds",
+        "弹出",
+        "气泡",
+        "礼盒",
+        "卡片",
+        "开盖",
+        "pop",
+        "bubble",
+        "card",
+        "open"
+      ]
+    },
+    {
+      "id": "sounds_purr",
+      "name": "Purr",
+      "category": "sounds",
+      "rel_path": "sounds/Purr.aiff",
+      "system_path": "/System/Library/Sounds/Purr.aiff",
+      "seconds": 0.758,
+      "size_kb": 213.2,
+      "tags": [
+        "sounds",
+        "柔和",
+        "温暖",
+        "呼噜",
+        "purr",
+        "warm",
+        "soft"
+      ]
+    },
+    {
+      "id": "sounds_sosumi",
+      "name": "Sosumi",
+      "category": "sounds",
+      "rel_path": "sounds/Sosumi.aiff",
+      "system_path": "/System/Library/Sounds/Sosumi.aiff",
+      "seconds": 1.539,
+      "size_kb": 433.0,
+      "tags": [
+        "sounds",
+        "经典",
+        "提示",
+        "强调",
+        "sosumi",
+        "classic",
+        "bell"
+      ]
+    },
+    {
+      "id": "sounds_submarine",
+      "name": "Submarine",
+      "category": "sounds",
+      "rel_path": "sounds/Submarine.aiff",
+      "system_path": "/System/Library/Sounds/Submarine.aiff",
+      "seconds": 1.492,
+      "size_kb": 419.8,
+      "tags": [
+        "sounds",
+        "潜艇",
+        "雷达",
+        "扫描",
+        "深邃",
+        "submarine",
+        "radar",
+        "scan",
+        "sonar"
+      ]
+    },
+    {
+      "id": "sounds_tink",
+      "name": "Tink",
+      "category": "sounds",
+      "rel_path": "sounds/Tink.aiff",
+      "system_path": "/System/Library/Sounds/Tink.aiff",
+      "seconds": 0.564,
+      "size_kb": 158.7,
+      "tags": [
+        "sounds",
+        "清脆",
+        "玻璃",
+        "微叮",
+        "进度",
+        "三连",
+        "步骤",
+        "chime",
+        "tick",
+        "step",
+        "glass",
+        "subtle"
+      ]
+    },
+    {
+      "id": "ink_inksoundbecomemouse",
+      "name": "InkSoundBecomeMouse",
+      "category": "ink",
+      "rel_path": "ink/InkSoundBecomeMouse.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/ink/InkSoundBecomeMouse.aif",
+      "seconds": 0.333,
+      "size_kb": 87.8,
+      "tags": [
+        "ink",
+        "切换鼠标",
+        "画笔转光标",
+        "cursor",
+        "mouse",
+        "pen"
+      ]
+    },
+    {
+      "id": "ink_inksoundstroke1",
+      "name": "InkSoundStroke1",
+      "category": "ink",
+      "rel_path": "ink/InkSoundStroke1.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/ink/InkSoundStroke1.aif",
+      "seconds": 0.52,
+      "size_kb": 136.3,
+      "tags": [
+        "ink",
+        "手写",
+        "画笔",
+        "划线",
+        "批注",
+        "标注",
+        "pen",
+        "draw",
+        "stroke",
+        "write",
+        "sketch"
+      ]
+    },
+    {
+      "id": "ink_inksoundstroke2",
+      "name": "InkSoundStroke2",
+      "category": "ink",
+      "rel_path": "ink/InkSoundStroke2.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/ink/InkSoundStroke2.aif",
+      "seconds": 0.337,
+      "size_kb": 88.8,
+      "tags": [
+        "ink",
+        "手写",
+        "画笔",
+        "划线",
+        "批注",
+        "标注",
+        "pen",
+        "draw",
+        "stroke",
+        "write",
+        "sketch"
+      ]
+    },
+    {
+      "id": "ink_inksoundstroke3",
+      "name": "InkSoundStroke3",
+      "category": "ink",
+      "rel_path": "ink/InkSoundStroke3.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/ink/InkSoundStroke3.aif",
+      "seconds": 0.759,
+      "size_kb": 198.6,
+      "tags": [
+        "ink",
+        "手写",
+        "画笔",
+        "划线",
+        "批注",
+        "标注",
+        "pen",
+        "draw",
+        "stroke",
+        "write",
+        "sketch"
+      ]
+    },
+    {
+      "id": "ink_inksoundstroke4",
+      "name": "InkSoundStroke4",
+      "category": "ink",
+      "rel_path": "ink/InkSoundStroke4.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/ink/InkSoundStroke4.aif",
+      "seconds": 0.574,
+      "size_kb": 150.5,
+      "tags": [
+        "ink",
+        "手写",
+        "画笔",
+        "划线",
+        "批注",
+        "标注",
+        "pen",
+        "draw",
+        "stroke",
+        "write",
+        "sketch"
+      ]
+    },
+    {
+      "id": "telephony_busy_tone_ansi",
+      "name": "busy_tone_ansi",
+      "category": "telephony",
+      "rel_path": "telephony/busy_tone_ansi.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/busy_tone_ansi.caf",
+      "seconds": 1.0,
+      "size_kb": 90.1,
+      "tags": [
+        "telephony",
+        "忙音",
+        "占线",
+        "挂断",
+        "busy",
+        "phone",
+        "error"
+      ]
+    },
+    {
+      "id": "telephony_busy_tone_cept",
+      "name": "busy_tone_cept",
+      "category": "telephony",
+      "rel_path": "telephony/busy_tone_cept.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/busy_tone_cept.caf",
+      "seconds": 1.0,
+      "size_kb": 90.1,
+      "tags": [
+        "telephony",
+        "忙音",
+        "占线",
+        "挂断",
+        "busy",
+        "phone",
+        "error"
+      ]
+    },
+    {
+      "id": "telephony_call_waiting_tone_ansi",
+      "name": "call_waiting_tone_ansi",
+      "category": "telephony",
+      "rel_path": "telephony/call_waiting_tone_ansi.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/call_waiting_tone_ansi.caf",
+      "seconds": 10.0,
+      "size_kb": 865.3,
+      "tags": [
+        "telephony",
+        "来电等待",
+        "呼叫",
+        "call",
+        "waiting",
+        "phone"
+      ]
+    },
+    {
+      "id": "telephony_call_waiting_tone_cept",
+      "name": "call_waiting_tone_cept",
+      "category": "telephony",
+      "rel_path": "telephony/call_waiting_tone_cept.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/call_waiting_tone_cept.caf",
+      "seconds": 8.0,
+      "size_kb": 693.1,
+      "tags": [
+        "telephony",
+        "来电等待",
+        "呼叫",
+        "call",
+        "waiting",
+        "phone"
+      ]
+    },
+    {
+      "id": "telephony_call_waiting_tone_low_priority",
+      "name": "call_waiting_tone_low_priority",
+      "category": "telephony",
+      "rel_path": "telephony/call_waiting_tone_low_priority.wav",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/call_waiting_tone_low_priority.caf",
+      "seconds": 0.51,
+      "size_kb": 51.8,
+      "tags": [
+        "telephony",
+        "来电等待",
+        "呼叫",
+        "call",
+        "waiting",
+        "phone"
+      ]
+    },
+    {
+      "id": "telephony_dtmf_0",
+      "name": "dtmf-0",
+      "category": "telephony",
+      "rel_path": "telephony/dtmf-0.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/dtmf-0.caf",
+      "seconds": 0.106,
+      "size_kb": 9.2,
+      "tags": [
+        "telephony",
+        "电话按键",
+        "拨号",
+        "数字键",
+        "phone",
+        "dial",
+        "keypad",
+        "dtmf"
+      ]
+    },
+    {
+      "id": "telephony_dtmf_1",
+      "name": "dtmf-1",
+      "category": "telephony",
+      "rel_path": "telephony/dtmf-1.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/dtmf-1.caf",
+      "seconds": 0.092,
+      "size_kb": 8.0,
+      "tags": [
+        "telephony",
+        "电话按键",
+        "拨号",
+        "数字键",
+        "phone",
+        "dial",
+        "keypad",
+        "dtmf"
+      ]
+    },
+    {
+      "id": "telephony_dtmf_2",
+      "name": "dtmf-2",
+      "category": "telephony",
+      "rel_path": "telephony/dtmf-2.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/dtmf-2.caf",
+      "seconds": 0.085,
+      "size_kb": 7.4,
+      "tags": [
+        "telephony",
+        "电话按键",
+        "拨号",
+        "数字键",
+        "phone",
+        "dial",
+        "keypad",
+        "dtmf"
+      ]
+    },
+    {
+      "id": "telephony_dtmf_3",
+      "name": "dtmf-3",
+      "category": "telephony",
+      "rel_path": "telephony/dtmf-3.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/dtmf-3.caf",
+      "seconds": 0.119,
+      "size_kb": 10.3,
+      "tags": [
+        "telephony",
+        "电话按键",
+        "拨号",
+        "数字键",
+        "phone",
+        "dial",
+        "keypad",
+        "dtmf"
+      ]
+    },
+    {
+      "id": "telephony_dtmf_4",
+      "name": "dtmf-4",
+      "category": "telephony",
+      "rel_path": "telephony/dtmf-4.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/dtmf-4.caf",
+      "seconds": 0.121,
+      "size_kb": 10.5,
+      "tags": [
+        "telephony",
+        "电话按键",
+        "拨号",
+        "数字键",
+        "phone",
+        "dial",
+        "keypad",
+        "dtmf"
+      ]
+    },
+    {
+      "id": "telephony_dtmf_5",
+      "name": "dtmf-5",
+      "category": "telephony",
+      "rel_path": "telephony/dtmf-5.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/dtmf-5.caf",
+      "seconds": 0.103,
+      "size_kb": 8.9,
+      "tags": [
+        "telephony",
+        "电话按键",
+        "拨号",
+        "数字键",
+        "phone",
+        "dial",
+        "keypad",
+        "dtmf"
+      ]
+    },
+    {
+      "id": "telephony_dtmf_6",
+      "name": "dtmf-6",
+      "category": "telephony",
+      "rel_path": "telephony/dtmf-6.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/dtmf-6.caf",
+      "seconds": 0.127,
+      "size_kb": 11.0,
+      "tags": [
+        "telephony",
+        "电话按键",
+        "拨号",
+        "数字键",
+        "phone",
+        "dial",
+        "keypad",
+        "dtmf"
+      ]
+    },
+    {
+      "id": "telephony_dtmf_7",
+      "name": "dtmf-7",
+      "category": "telephony",
+      "rel_path": "telephony/dtmf-7.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/dtmf-7.caf",
+      "seconds": 0.115,
+      "size_kb": 10.0,
+      "tags": [
+        "telephony",
+        "电话按键",
+        "拨号",
+        "数字键",
+        "phone",
+        "dial",
+        "keypad",
+        "dtmf"
+      ]
+    },
+    {
+      "id": "telephony_dtmf_8",
+      "name": "dtmf-8",
+      "category": "telephony",
+      "rel_path": "telephony/dtmf-8.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/dtmf-8.caf",
+      "seconds": 0.112,
+      "size_kb": 9.7,
+      "tags": [
+        "telephony",
+        "电话按键",
+        "拨号",
+        "数字键",
+        "phone",
+        "dial",
+        "keypad",
+        "dtmf"
+      ]
+    },
+    {
+      "id": "telephony_dtmf_9",
+      "name": "dtmf-9",
+      "category": "telephony",
+      "rel_path": "telephony/dtmf-9.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/dtmf-9.caf",
+      "seconds": 0.106,
+      "size_kb": 9.2,
+      "tags": [
+        "telephony",
+        "电话按键",
+        "拨号",
+        "数字键",
+        "phone",
+        "dial",
+        "keypad",
+        "dtmf"
+      ]
+    },
+    {
+      "id": "telephony_dtmf_pound",
+      "name": "dtmf-pound",
+      "category": "telephony",
+      "rel_path": "telephony/dtmf-pound.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/dtmf-pound.caf",
+      "seconds": 0.099,
+      "size_kb": 8.6,
+      "tags": [
+        "telephony",
+        "电话按键",
+        "拨号",
+        "数字键",
+        "phone",
+        "dial",
+        "keypad",
+        "dtmf"
+      ]
+    },
+    {
+      "id": "telephony_dtmf_star",
+      "name": "dtmf-star",
+      "category": "telephony",
+      "rel_path": "telephony/dtmf-star.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/dtmf-star.caf",
+      "seconds": 0.138,
+      "size_kb": 12.0,
+      "tags": [
+        "telephony",
+        "电话按键",
+        "拨号",
+        "数字键",
+        "phone",
+        "dial",
+        "keypad",
+        "dtmf"
+      ]
+    },
+    {
+      "id": "telephony_end_call_tone_cept",
+      "name": "end_call_tone_cept",
+      "category": "telephony",
+      "rel_path": "telephony/end_call_tone_cept.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/end_call_tone_cept.caf",
+      "seconds": 1.2,
+      "size_kb": 107.4,
+      "tags": [
+        "telephony",
+        "挂断",
+        "通话结束",
+        "hangup",
+        "end",
+        "call"
+      ]
+    },
+    {
+      "id": "telephony_ringback_tone_ansi",
+      "name": "ringback_tone_ansi",
+      "category": "telephony",
+      "rel_path": "telephony/ringback_tone_ansi.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/ringback_tone_ansi.caf",
+      "seconds": 6.0,
+      "size_kb": 520.8,
+      "tags": [
+        "telephony",
+        "回铃",
+        "拨号中",
+        "等待接通",
+        "ring",
+        "phone",
+        "call"
+      ]
+    },
+    {
+      "id": "telephony_ringback_tone_cept",
+      "name": "ringback_tone_cept",
+      "category": "telephony",
+      "rel_path": "telephony/ringback_tone_cept.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/telephony/ringback_tone_cept.caf",
+      "seconds": 5.0,
+      "size_kb": 434.7,
+      "tags": [
+        "telephony",
+        "回铃",
+        "拨号中",
+        "等待接通",
+        "ring",
+        "phone",
+        "call"
+      ]
+    },
+    {
+      "id": "system_grab",
+      "name": "Grab",
+      "category": "system",
+      "rel_path": "system/Grab.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/Grab.aif",
+      "seconds": 0.493,
+      "size_kb": 129.4,
+      "tags": [
+        "system",
+        "抓取",
+        "截图",
+        "选取",
+        "grab",
+        "capture"
+      ]
+    },
+    {
+      "id": "system_media_keys",
+      "name": "Media Keys",
+      "category": "system",
+      "rel_path": "system/Media Keys.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/Media Keys.aif",
+      "seconds": 0.382,
+      "size_kb": 49.5,
+      "tags": [
+        "system",
+        "表冠",
+        "拨盘",
+        "跳框",
+        "步进",
+        "滚动",
+        "微嗒",
+        "crown",
+        "tick",
+        "grid",
+        "sweep",
+        "pip"
+      ]
+    },
+    {
+      "id": "system_screen_capture",
+      "name": "Screen Capture",
+      "category": "system",
+      "rel_path": "system/Screen Capture.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/Screen Capture.aif",
+      "seconds": 0.729,
+      "size_kb": 205.1,
+      "tags": [
+        "system",
+        "截图",
+        "拍照",
+        "快门",
+        "定格",
+        "screenshot",
+        "camera",
+        "shutter",
+        "capture"
+      ]
+    },
+    {
+      "id": "system_sentmessage",
+      "name": "SentMessage",
+      "category": "system",
+      "rel_path": "system/SentMessage.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/SentMessage.caf",
+      "seconds": 0.494,
+      "size_kb": 89.1,
+      "tags": [
+        "system",
+        "发送消息",
+        "微信",
+        "气泡",
+        "发指令",
+        "send",
+        "message",
+        "wechat",
+        "chat"
+      ]
+    },
+    {
+      "id": "system_shutter",
+      "name": "Shutter",
+      "category": "system",
+      "rel_path": "system/Shutter.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/Shutter.aif",
+      "seconds": 0.493,
+      "size_kb": 129.4,
+      "tags": [
+        "system",
+        "快门",
+        "拍照",
+        "截图",
+        "shutter",
+        "camera",
+        "photo"
+      ]
+    },
+    {
+      "id": "system_volume_mount",
+      "name": "Volume Mount",
+      "category": "system",
+      "rel_path": "system/Volume Mount.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/Volume Mount.aif",
+      "seconds": 1.044,
+      "size_kb": 293.8,
+      "tags": [
+        "system",
+        "挂载",
+        "接入",
+        "插件",
+        "连接",
+        "api",
+        "mount",
+        "connect",
+        "plugin"
+      ]
+    },
+    {
+      "id": "system_volume_unmount",
+      "name": "Volume Unmount",
+      "category": "system",
+      "rel_path": "system/Volume Unmount.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/Volume Unmount.aif",
+      "seconds": 0.569,
+      "size_kb": 149.2,
+      "tags": [
+        "system",
+        "卸载",
+        "断开",
+        "移除",
+        "unmount",
+        "disconnect",
+        "remove"
+      ]
+    },
+    {
+      "id": "system_acknowledgment_sent",
+      "name": "acknowledgment_sent",
+      "category": "system",
+      "rel_path": "system/acknowledgment_sent.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/acknowledgment_sent.caf",
+      "seconds": 0.286,
+      "size_kb": 111.2,
+      "tags": [
+        "system",
+        "收到",
+        "回复",
+        "确认",
+        "已读",
+        "reply",
+        "ack",
+        "received",
+        "chat"
+      ]
+    },
+    {
+      "id": "system_begin_record",
+      "name": "begin_record",
+      "category": "system",
+      "rel_path": "system/begin_record.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/begin_record.caf",
+      "seconds": 0.454,
+      "size_kb": 43.1,
+      "tags": [
+        "system",
+        "开始录制",
+        "启动",
+        "开机",
+        "激活",
+        "start",
+        "record",
+        "activate"
+      ]
+    },
+    {
+      "id": "system_burn_complete",
+      "name": "burn complete",
+      "category": "system",
+      "rel_path": "system/burn complete.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/burn complete.aif",
+      "seconds": 0.954,
+      "size_kb": 249.2,
+      "tags": [
+        "system",
+        "渲染完成",
+        "导出成功",
+        "打包完成",
+        "export",
+        "complete",
+        "done"
+      ]
+    },
+    {
+      "id": "system_burn_failed",
+      "name": "burn failed",
+      "category": "system",
+      "rel_path": "system/burn failed.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/burn failed.aif",
+      "seconds": 0.954,
+      "size_kb": 249.2,
+      "tags": [
+        "system",
+        "渲染失败",
+        "出错",
+        "报错",
+        "failed",
+        "error"
+      ]
+    },
+    {
+      "id": "system_end_record",
+      "name": "end_record",
+      "category": "system",
+      "rel_path": "system/end_record.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/end_record.caf",
+      "seconds": 0.427,
+      "size_kb": 40.8,
+      "tags": [
+        "system",
+        "结束录制",
+        "停止",
+        "完成",
+        "stop",
+        "end",
+        "record"
+      ]
+    },
+    {
+      "id": "system_head_gestures_double_nod",
+      "name": "head_gestures_double_nod",
+      "category": "system",
+      "rel_path": "system/head_gestures_double_nod.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/head_gestures_double_nod.caf",
+      "seconds": 1.365,
+      "size_kb": 388.0,
+      "tags": [
+        "system",
+        "点头",
+        "摇头",
+        "手势",
+        "确认",
+        "否定",
+        "gesture",
+        "nod",
+        "shake"
+      ]
+    },
+    {
+      "id": "system_head_gestures_double_shake",
+      "name": "head_gestures_double_shake",
+      "category": "system",
+      "rel_path": "system/head_gestures_double_shake.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/head_gestures_double_shake.caf",
+      "seconds": 1.248,
+      "size_kb": 354.9,
+      "tags": [
+        "system",
+        "点头",
+        "摇头",
+        "手势",
+        "确认",
+        "否定",
+        "gesture",
+        "nod",
+        "shake"
+      ]
+    },
+    {
+      "id": "system_head_gestures_partial_nod",
+      "name": "head_gestures_partial_nod",
+      "category": "system",
+      "rel_path": "system/head_gestures_partial_nod.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/head_gestures_partial_nod.caf",
+      "seconds": 0.148,
+      "size_kb": 24.8,
+      "tags": [
+        "system",
+        "点头",
+        "摇头",
+        "手势",
+        "确认",
+        "否定",
+        "gesture",
+        "nod",
+        "shake"
+      ]
+    },
+    {
+      "id": "system_head_gestures_partial_shake",
+      "name": "head_gestures_partial_shake",
+      "category": "system",
+      "rel_path": "system/head_gestures_partial_shake.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/head_gestures_partial_shake.caf",
+      "seconds": 0.126,
+      "size_kb": 21.7,
+      "tags": [
+        "system",
+        "点头",
+        "摇头",
+        "手势",
+        "确认",
+        "否定",
+        "gesture",
+        "nod",
+        "shake"
+      ]
+    },
+    {
+      "id": "system_media_handoff",
+      "name": "media_handoff",
+      "category": "system",
+      "rel_path": "system/media_handoff.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/media_handoff.caf",
+      "seconds": 0.98,
+      "size_kb": 279.5,
+      "tags": [
+        "system",
+        "流转",
+        "接力",
+        "跨设备",
+        "手机控电脑",
+        "handoff",
+        "sync",
+        "remote"
+      ]
+    },
+    {
+      "id": "system_media_paused",
+      "name": "media_paused",
+      "category": "system",
+      "rel_path": "system/media_paused.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/media_paused.caf",
+      "seconds": 0.591,
+      "size_kb": 170.3,
+      "tags": [
+        "system",
+        "暂停",
+        "停顿",
+        "pause",
+        "hold"
+      ]
+    },
+    {
+      "id": "system_mic_mute",
+      "name": "mic_mute",
+      "category": "system",
+      "rel_path": "system/mic_mute.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/mic_mute.caf",
+      "seconds": 0.394,
+      "size_kb": 114.9,
+      "tags": [
+        "system",
+        "静音",
+        "关闭",
+        "mute",
+        "off",
+        "toggle"
+      ]
+    },
+    {
+      "id": "system_mic_unmute",
+      "name": "mic_unmute",
+      "category": "system",
+      "rel_path": "system/mic_unmute.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/mic_unmute.caf",
+      "seconds": 0.291,
+      "size_kb": 85.9,
+      "tags": [
+        "system",
+        "开启",
+        "开麦",
+        "启用",
+        "unmute",
+        "on",
+        "toggle"
+      ]
+    },
+    {
+      "id": "system_mic_unmute_fail",
+      "name": "mic_unmute_fail",
+      "category": "system",
+      "rel_path": "system/mic_unmute_fail.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/mic_unmute_fail.caf",
+      "seconds": 0.347,
+      "size_kb": 48.8,
+      "tags": [
+        "system",
+        "开启",
+        "开麦",
+        "启用",
+        "unmute",
+        "on",
+        "toggle"
+      ]
+    },
+    {
+      "id": "system_payment_failure",
+      "name": "payment_failure",
+      "category": "system",
+      "rel_path": "system/payment_failure.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/payment_failure.aif",
+      "seconds": 2.187,
+      "size_kb": 286.6,
+      "tags": [
+        "system",
+        "失败",
+        "报错",
+        "拒付",
+        "fail",
+        "error",
+        "reject"
+      ]
+    },
+    {
+      "id": "system_payment_success",
+      "name": "payment_success",
+      "category": "system",
+      "rel_path": "system/payment_success.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/payment_success.aif",
+      "seconds": 1.407,
+      "size_kb": 185.8,
+      "tags": [
+        "system",
+        "交付",
+        "成功",
+        "完成",
+        "解锁",
+        "到账",
+        "苹果支付",
+        "deliver",
+        "success",
+        "complete",
+        "unlock",
+        "pay"
+      ]
+    },
+    {
+      "id": "system_screen_sharing_started",
+      "name": "screen_sharing_started",
+      "category": "system",
+      "rel_path": "system/screen_sharing_started.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/system/screen_sharing_started.caf",
+      "seconds": 1.487,
+      "size_kb": 422.3,
+      "tags": [
+        "system",
+        "投屏",
+        "共享",
+        "远程",
+        "remote",
+        "share",
+        "screen"
+      ]
+    },
+    {
+      "id": "finder_empty_trash",
+      "name": "empty trash",
+      "category": "finder",
+      "rel_path": "finder/empty trash.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/finder/empty trash.aif",
+      "seconds": 0.825,
+      "size_kb": 232.2,
+      "tags": [
+        "finder",
+        "清空",
+        "清理",
+        "揉纸",
+        "empty",
+        "trash",
+        "clean"
+      ]
+    },
+    {
+      "id": "finder_move_to_trash",
+      "name": "move to trash",
+      "category": "finder",
+      "rel_path": "finder/move to trash.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/finder/move to trash.aif",
+      "seconds": 2.186,
+      "size_kb": 569.2,
+      "tags": [
+        "finder",
+        "删除",
+        "扔垃圾",
+        "揉纸",
+        "丢弃旧方法",
+        "trash",
+        "delete",
+        "paper",
+        "crumple"
+      ]
+    },
+    {
+      "id": "facetime_multiway_invitation",
+      "name": "multiway_invitation",
+      "category": "facetime",
+      "rel_path": "facetime/multiway_invitation.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/facetime/multiway_invitation.caf",
+      "seconds": 2.212,
+      "size_kb": 385.0,
+      "tags": [
+        "facetime",
+        "邀请",
+        "来电",
+        "派单",
+        "invite",
+        "call",
+        "incoming"
+      ]
+    },
+    {
+      "id": "facetime_multiway_join",
+      "name": "multiway_join",
+      "category": "facetime",
+      "rel_path": "facetime/multiway_join.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/facetime/multiway_join.caf",
+      "seconds": 0.654,
+      "size_kb": 116.6,
+      "tags": [
+        "facetime",
+        "加入",
+        "协作",
+        "上线",
+        "团队",
+        "join",
+        "team",
+        "online"
+      ]
+    },
+    {
+      "id": "facetime_multiway_leave",
+      "name": "multiway_leave",
+      "category": "facetime",
+      "rel_path": "facetime/multiway_leave.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/facetime/multiway_leave.caf",
+      "seconds": 0.444,
+      "size_kb": 80.4,
+      "tags": [
+        "facetime",
+        "离开",
+        "下线",
+        "退出",
+        "leave",
+        "offline",
+        "exit"
+      ]
+    },
+    {
+      "id": "siri_jbl_begin",
+      "name": "jbl_begin",
+      "category": "siri",
+      "rel_path": "siri/jbl_begin.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/siri/jbl_begin.caf",
+      "seconds": 1.22,
+      "size_kb": 461.4,
+      "tags": [
+        "siri",
+        "ai唤醒",
+        "语音助手",
+        "智能体",
+        "启动",
+        "ai",
+        "wake",
+        "assistant"
+      ]
+    },
+    {
+      "id": "siri_jbl_begin_short",
+      "name": "jbl_begin_short",
+      "category": "siri",
+      "rel_path": "siri/jbl_begin_short.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/siri/jbl_begin_short.caf",
+      "seconds": 0.937,
+      "size_kb": 355.3,
+      "tags": [
+        "siri",
+        "ai唤醒",
+        "语音助手",
+        "智能体",
+        "启动",
+        "ai",
+        "wake",
+        "assistant"
+      ]
+    },
+    {
+      "id": "siri_jbl_cancel",
+      "name": "jbl_cancel",
+      "category": "siri",
+      "rel_path": "siri/jbl_cancel.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/siri/jbl_cancel.caf",
+      "seconds": 1.961,
+      "size_kb": 739.3,
+      "tags": [
+        "siri",
+        "ai取消",
+        "中止",
+        "撤回",
+        "ai",
+        "cancel",
+        "abort"
+      ]
+    },
+    {
+      "id": "siri_jbl_confirm",
+      "name": "jbl_confirm",
+      "category": "siri",
+      "rel_path": "siri/jbl_confirm.caf",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/siri/jbl_confirm.caf",
+      "seconds": 0.582,
+      "size_kb": 222.3,
+      "tags": [
+        "siri",
+        "ai确认",
+        "指令生效",
+        "完成",
+        "ai",
+        "confirm",
+        "done"
+      ]
+    },
+    {
+      "id": "accessibility_mouse_keys_off",
+      "name": "Mouse Keys OFF",
+      "category": "accessibility",
+      "rel_path": "accessibility/Mouse Keys OFF.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/accessibility/Mouse Keys OFF.aif",
+      "seconds": 0.287,
+      "size_kb": 75.8,
+      "tags": [
+        "accessibility",
+        "鼠标开关",
+        "切换",
+        "mouse",
+        "toggle",
+        "switch"
+      ]
+    },
+    {
+      "id": "accessibility_mouse_keys_on",
+      "name": "Mouse Keys ON",
+      "category": "accessibility",
+      "rel_path": "accessibility/Mouse Keys ON.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/accessibility/Mouse Keys ON.aif",
+      "seconds": 0.302,
+      "size_kb": 79.8,
+      "tags": [
+        "accessibility",
+        "鼠标开关",
+        "切换",
+        "mouse",
+        "toggle",
+        "switch"
+      ]
+    },
+    {
+      "id": "accessibility_slow_keys_1st_key_pressed",
+      "name": "Slow Keys, 1st Key Pressed",
+      "category": "accessibility",
+      "rel_path": "accessibility/Slow Keys, 1st Key Pressed.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/accessibility/Slow Keys, 1st Key Pressed.aif",
+      "seconds": 0.109,
+      "size_kb": 29.8,
+      "tags": [
+        "accessibility",
+        "键盘",
+        "按键",
+        "敲击",
+        "打字",
+        "key",
+        "keyboard",
+        "type",
+        "click"
+      ]
+    },
+    {
+      "id": "accessibility_slow_keys_key_registered",
+      "name": "Slow Keys, Key Registered",
+      "category": "accessibility",
+      "rel_path": "accessibility/Slow Keys, Key Registered.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/accessibility/Slow Keys, Key Registered.aif",
+      "seconds": 0.303,
+      "size_kb": 80.1,
+      "tags": [
+        "accessibility",
+        "键盘",
+        "按键",
+        "敲击",
+        "打字",
+        "key",
+        "keyboard",
+        "type",
+        "click"
+      ]
+    },
+    {
+      "id": "accessibility_sticky_keys_locked",
+      "name": "Sticky Keys Locked",
+      "category": "accessibility",
+      "rel_path": "accessibility/Sticky Keys Locked.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/accessibility/Sticky Keys Locked.aif",
+      "seconds": 0.375,
+      "size_kb": 98.8,
+      "tags": [
+        "accessibility",
+        "开关",
+        "快捷键",
+        "锁定",
+        "切换",
+        "switch",
+        "toggle",
+        "lock",
+        "modifier"
+      ]
+    },
+    {
+      "id": "accessibility_sticky_keys_modifer",
+      "name": "Sticky Keys MODIFER",
+      "category": "accessibility",
+      "rel_path": "accessibility/Sticky Keys MODIFER.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/accessibility/Sticky Keys MODIFER.aif",
+      "seconds": 0.411,
+      "size_kb": 108.2,
+      "tags": [
+        "accessibility",
+        "开关",
+        "快捷键",
+        "锁定",
+        "切换",
+        "switch",
+        "toggle",
+        "lock",
+        "modifier"
+      ]
+    },
+    {
+      "id": "accessibility_sticky_keys_off",
+      "name": "Sticky Keys OFF",
+      "category": "accessibility",
+      "rel_path": "accessibility/Sticky Keys OFF.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/accessibility/Sticky Keys OFF.aif",
+      "seconds": 0.491,
+      "size_kb": 129.0,
+      "tags": [
+        "accessibility",
+        "开关",
+        "快捷键",
+        "锁定",
+        "切换",
+        "switch",
+        "toggle",
+        "lock",
+        "modifier"
+      ]
+    },
+    {
+      "id": "accessibility_sticky_keys_on",
+      "name": "Sticky Keys ON",
+      "category": "accessibility",
+      "rel_path": "accessibility/Sticky Keys ON.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/accessibility/Sticky Keys ON.aif",
+      "seconds": 0.992,
+      "size_kb": 259.0,
+      "tags": [
+        "accessibility",
+        "开关",
+        "快捷键",
+        "锁定",
+        "切换",
+        "switch",
+        "toggle",
+        "lock",
+        "modifier"
+      ]
+    },
+    {
+      "id": "accessibility_sticky_keys_stuck",
+      "name": "Sticky Keys Stuck",
+      "category": "accessibility",
+      "rel_path": "accessibility/Sticky Keys Stuck.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/accessibility/Sticky Keys Stuck.aif",
+      "seconds": 0.261,
+      "size_kb": 69.1,
+      "tags": [
+        "accessibility",
+        "开关",
+        "快捷键",
+        "锁定",
+        "切换",
+        "switch",
+        "toggle",
+        "lock",
+        "modifier"
+      ]
+    },
+    {
+      "id": "dock_drag_to_trash",
+      "name": "drag to trash",
+      "category": "dock",
+      "rel_path": "dock/drag to trash.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/dock/drag to trash.aif",
+      "seconds": 0.501,
+      "size_kb": 140.9,
+      "tags": [
+        "dock",
+        "拖入回收站",
+        "丢弃",
+        "drag",
+        "trash",
+        "drop"
+      ]
+    },
+    {
+      "id": "dock_poof_item_off_dock",
+      "name": "poof item off dock",
+      "category": "dock",
+      "rel_path": "dock/poof item off dock.aif",
+      "system_path": "/System/Library/Components/CoreAudio.component/Contents/SharedSupport/SystemSounds/dock/poof item off dock.aif",
+      "seconds": 0.337,
+      "size_kb": 88.8,
+      "tags": [
+        "dock",
+        "消失",
+        "魔法",
+        "一键清除",
+        "烟雾",
+        "poof",
+        "vanish",
+        "magic",
+        "disappear"
+      ]
+    }
+  ]
+}
